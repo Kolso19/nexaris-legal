@@ -157,9 +157,9 @@ These Terms are governed by applicable Polish law and relevant European Union re
 
 For questions, technical assistance, reports or appeals, please contact the Beyond Reality administration.
 
-**Operator:** [Legal name of the operator]
+**Operator:** Kolso19
 
-**Contact:** [Contact email address]
+**Contact:** [Discord](https://discord.com/users/754418594443558962)
 
 **Discord Community:** https://dsc.gg/beyond-reality
 
