@@ -15,8 +15,8 @@ This Privacy Policy explains how information may be collected, processed, stored
 
 The data controller responsible for personal data processed by NΞXΛRIS is:
 
-**Operator:** [Legal name of the operator]
-**Contact:** [Contact email address]
+**Operator:** Kolso19
+**Contact:** [Discord](https://discord.com/users/754418594443558962)
 **Community:** Beyond Reality
 
 ## 3. Information We Collect
@@ -132,7 +132,7 @@ For privacy-related questions, personal data requests or concerns, please contac
 
 **Discord Community:** https://dsc.gg/beyond-reality
 
-**Privacy Contact:** [Contact email address]
+**Privacy Contact:** https://discord.com/users/754418594443558962
 
 ━━━━━━━━━━━━━━━━━━━━━━
 
